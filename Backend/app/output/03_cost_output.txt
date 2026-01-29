@@ -1,0 +1,9 @@
+{
+    "estimated_minutes": 12,
+    "cost_breakdown": {
+        "linux": 0.032,
+        "windows": 0.064,
+        "macos": 0.32
+    },
+    "total_cost_usd": 0.416
+}

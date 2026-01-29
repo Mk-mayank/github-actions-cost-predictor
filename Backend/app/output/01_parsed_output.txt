@@ -1,0 +1,10 @@
+{
+    "job_count": 3,
+    "total_steps": 4,
+    "runner_summary": {
+        "linux": 1,
+        "windows": 1,
+        "macos": 1,
+        "unknown": 0
+    }
+}
